@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tentang - Galeri 1 Siswa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .about-page { max-width: 860px; margin: 0 auto; padding: 40px 0 60px 0; }
+
+      .about-label {
+        display: inline-block; font-size: 12px; font-weight: 600;
+        color: #6366f1; text-transform: uppercase; letter-spacing: 1px;
+        margin-bottom: 12px;
+      }
+
+      .about-title {
+        font-family: var(--font-heading, 'Playfair Display', serif);
+        font-size: 34px; font-weight: 700; color: var(--text-primary, #1a1a2e);
+        margin-bottom: 24px; line-height: 1.2;
+      }
+      .about-title span { color: #000000; }
+
+      .about-hero {
+        display: flex; gap: 40px; align-items: flex-start; margin-bottom: 56px;
+      }
+      .about-hero-text { flex: 1; }
+      .about-hero-text p {
+        font-size: 15px; color: var(--text-secondary, #6b7280);
+        line-height: 1.8; margin-bottom: 12px;
+      }
+
+      .about-hero-img {
+        width: 260px; height: 180px; flex-shrink: 0;
+        background: linear-gradient(135deg, #ffffff, #ffffff);
+        border-radius: 16px; display: flex; align-items: center;
+        justify-content: center; position: relative; overflow: hidden;
+      }
+      .about-hero-img i { font-size: 72px; color: #93a6f8; opacity: 0.6; }
+      .about-hero-img .deco {
+        position: absolute; width: 10px; height: 10px;
+        background: #818cf8; border-radius: 50%; opacity: 0.35;
+      }
+      .about-hero-img .deco-1 { top: 18px; right: 24px; }
+      .about-hero-img .deco-2 { bottom: 22px; left: 20px; }
+      .about-hero-img .deco-plus {
+        position: absolute; font-size: 20px; color: #818cf8; opacity: 0.4; font-weight: 700;
+      }
+      .about-hero-img .dp1 { top: 14px; left: 18px; }
+      .about-hero-img .dp2 { bottom: 14px; right: 18px; }
+
+      /* Section heading */
+      .section-heading {
+        font-family: var(--font-heading, 'Playfair Display', serif);
+        font-size: 24px; font-weight: 700; color: var(--text-primary, #1a1a2e);
+        margin-bottom: 28px;
+      }
+
+      /* Feature list (vertical) */
+      .feature-list { display: flex; flex-direction: column; gap: 24px; margin-bottom: 56px; }
+
+      .feature-row {
+        display: flex; gap: 20px; align-items: flex-start;
+      }
+      .feature-icon-box {
+        width: 52px; height: 52px; border-radius: 14px;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 24px; flex-shrink: 0;
+      }
+      .feature-icon-box.blue   { background: #dbeafe; color: #3b82f6; }
+      .feature-icon-box.green  { background: #d1fae5; color: #10b981; }
+      .feature-icon-box.purple { background: #ede9fe; color: #8b5cf6; }
+
+      .feature-text h3 {
+        font-size: 16px; font-weight: 600; color: var(--text-primary, #1a1a2e);
+        margin-bottom: 4px;
+      }
+      .feature-text p {
+        font-size: 13px; color: var(--text-secondary, #6b7280); line-height: 1.7;
+      }
+
+      /* Info box */
+      .info-box {
+        background: var(--card-bg, #fff);
+        border: 1px solid var(--border-color, #e5e7eb);
+        border-radius: 16px; padding: 28px 32px;
+      }
+      .info-box h3 {
+        font-size: 16px; font-weight: 700; color: var(--text-primary, #1a1a2e);
+        margin-bottom: 10px; display: flex; align-items: center; gap: 8px;
+      }
+      .info-box h3 i { color: #6366f1; }
+      .info-box p {
+        font-size: 14px; color: var(--text-secondary, #6b7280); line-height: 1.8;
+      }
+
+      @media (max-width: 768px) {
+        .about-hero { flex-direction: column; }
+        .about-hero-img { width: 100%; height: 140px; }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="logo-area">
+        <div class="logo-icon"><i class="ph ph-camera"></i></div>
+        <div class="logo-text"><h1>Galeri 1 Siswa</h1><p>sekolah &bull; pribadi</p></div>
+      </div>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="nav-item"><i class="ph ph-squares-four"></i> Galeri</a>
+        <a href="tentang.html" class="nav-item active"><i class="ph ph-info"></i> Tentang</a>
+        <a href="kontak.html" class="nav-item"><i class="ph ph-user-circle"></i> Profil</a>
+      </nav>
+      <div class="header-actions">
+        <a href="upload.html" class="action-pill active" style="text-decoration: none; background-color: var(--accent-blue); color: var(--text-primary); border-color: var(--accent-blue);">
+          <i class="ph ph-upload-simple"></i> Upload Karya
+        </a>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="view-section active">
+        <section class="about-page">
+
+          <span class="about-label"></span>
+
+          <div class="about-hero">
+            <div class="about-hero-text">
+              <h2 class="about-title">Tentang <span>Galeri1Siswa</span></h2>
+              <p>
+                Galeri1Siswa merupakan platform digital yang dirancang
+                sebagai wadah kreativitas bagi siswa SMKN 1 Cimahi,
+                khususnya jurusan SIJA.
+              </p>
+              <p>
+                Platform ini memungkinkan setiap siswa untuk menampilkan,
+                menyimpan, dan membagikan hasil karya terbaik mereka
+                dalam berbagai bidang seperti fotografi, desain,
+                dan dokumentasi kegiatan.
+              </p>
+            </div>
+            <div class="about-hero-img">
+            
+            
+            </div>
+          </div>
+
+          <h3 class="section-heading"></h3>
+
+          <div class="feature-list">
+            <div class="feature-row">
+              <div class="feature-icon-box blue"><i class="ph ph-monitor"></i></div>
+              <div class="feature-text">
+                <h3>Galeri Digital</h3>
+                <p>Menampilkan karya siswa dalam bentuk galeri yang tersusun rapi,
+                  dengan tampilan modern serta fitur interaktif untuk
+                  melihat detail karya dengan mudah.</p>
+              </div>
+            </div>
+            <div class="feature-row">
+              <div class="feature-icon-box green"><i class="ph ph-folders"></i></div>
+              <div class="feature-text">
+                <h3>Manajemen Kategori</h3>
+                <p>Karya dapat dikelompokkan berdasarkan kategori seperti IOT,
+                  Game, Aplikasi, dan Website sehingga memudahkan pencarian
+                  dan pengelolaan.</p>
+              </div>
+            </div>
+            <div class="feature-row">
+              <div class="feature-icon-box purple"><i class="ph ph-layout"></i></div>
+              <div class="feature-text">
+                <h3>Tampilan Sederhana & Nyaman</h3>
+                <p>Dirancang dengan antarmuka yang bersih, ringan, dan mudah digunakan
+                  sehingga memberikan pengalaman pengguna yang nyaman
+                  saat menjelajah galeri.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-box">
+            
+            <p>
+            Dibuat oleh Razan Fakhira Kurniawan, siswa SIJA SMKN 1 Cimahi, sebagai proyek pribadi untuk menampilkan karya-karya siswa dalam bentuk galeri digital yang mudah diakses dan dikelola.
+            </p>
+          </div>
+
+        </section>
+      </div>
+    </main>
+
+    <footer style="text-align: center; padding: 32px; color: var(--text-secondary); font-size: 13px; border-top: 1px solid var(--border-color);">
+      <p>&copy; 2025 Galeri 1 Siswa. &nbsp;|&nbsp; admin area</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

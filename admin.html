@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard - Galeri 1 Siswa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="loginView" class="view-section active" style="min-height: 100vh; display: flex; align-items: center; justify-content: center; background-color: var(--bg-color);">
+      <div class="login-card" style="background: #fff; padding: 40px; border-radius: var(--card-radius); box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1); width: 100%; max-width: 400px;">
+        <div style="text-align: center; margin-bottom: 24px">
+          <div class="logo-icon" style="margin: 0 auto 16px auto"><i class="ph ph-lock-key"></i></div>
+          <h2 style="font-family: var(--font-heading)">Admin Login</h2>
+          <p style="color: var(--text-secondary); font-size: 14px">Masukkan kredensial untuk akses dashboard.</p>
+        </div>
+        <form id="loginForm">
+          <div class="form-group"><label for="username">Username</label><input type="text" id="username" required /></div>
+          <div class="form-group"><label for="password">Password</label><input type="password" id="password" required /></div>
+          <div id="loginError" style="color: #ef4444; font-size: 13px; margin-bottom: 16px; display: none;">Username atau password salah.</div>
+          <button type="submit" class="submit-btn">Login</button>
+        </form>
+        <div style="text-align: center; margin-top: 24px"><a href="index.html" style="color: var(--text-secondary); font-size: 14px; text-decoration: none;"><i class="ph ph-arrow-left"></i> Kembali ke Galeri</a></div>
+      </div>
+    </div>
+
+    <div id="dashboardView" style="display: none">
+      <header class="header">
+        <div class="logo-area"><div class="logo-icon" style="background-color: #ef4444"><i class="ph ph-shield-check"></i></div><div class="logo-text"><h1>Admin Dashboard</h1><p>Galeri 1 Siswa</p></div></div>
+        <div class="header-actions"><button id="logoutBtn" class="action-pill" style="cursor: pointer; background: transparent"><i class="ph ph-sign-out"></i> Logout</button></div>
+      </header>
+      <main class="container">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin: 40px 0 24px 0;">
+          <div><h2 style="font-family: var(--font-heading); font-size: 32px; margin-bottom: 8px;">Kelola Karya Siswa</h2><p style="color: var(--text-secondary)">Total <span id="adminTotalCount" style="font-weight: 600">0</span> karya.</p></div>
+          <a href="upload.html" class="submit-btn" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px; width: auto; padding: 10px 20px;"><i class="ph ph-plus"></i> Tambah Karya</a>
+        </div>
+        <div class="admin-table-container"><table class="admin-table"><thead><tr><th>Foto</th><th>Judul & Info</th><th>Kategori</th><th>Aksi</th></tr></thead><tbody id="adminTableBody"></tbody></table></div>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin: 40px 0 24px 0;">
+          <div><h2 style="font-family: var(--font-heading); font-size: 28px; margin-bottom: 8px;">Karya Menunggu Review</h2><p style="color: var(--text-secondary)">Ada <span id="pendingTotalCount" style="font-weight: 600">0</span> karya yang belum disetujui.</p></div>
+        </div>
+        <div class="admin-table-container"><table class="admin-table"><thead><tr><th>Foto</th><th>Judul & Info</th><th>Pengirim</th><th>Aksi Review</th></tr></thead><tbody id="pendingTableBody"></tbody></table></div>
+      </main>
+    </div>
+    <script src="admin.js"></script>
+  </body>
+</html>

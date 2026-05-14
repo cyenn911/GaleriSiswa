@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil - Galeri 1 Siswa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .profile-section {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 40px 0;
+      }
+      .profile-card {
+        background: var(--card-bg, #fff);
+        border: 1px solid var(--border-color, #e5e7eb);
+        border-radius: var(--card-radius, 12px);
+        padding: 48px 40px;
+        text-align: center;
+      }
+      .profile-avatar {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #6366f1, #8b5cf6);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 20px auto;
+        font-size: 40px;
+        color: #fff;
+        font-family: var(--font-heading, 'Playfair Display', serif);
+        font-weight: 700;
+      }
+      .profile-name {
+        font-family: var(--font-heading, 'Playfair Display', serif);
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--text-primary, #1a1a2e);
+        margin-bottom: 4px;
+      }
+      .profile-role {
+        font-size: 14px;
+        color: var(--text-secondary, #6b7280);
+        margin-bottom: 32px;
+      }
+      .profile-info {
+        text-align: left;
+        margin-bottom: 32px;
+      }
+      .profile-info-item {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 14px 0;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+      }
+      .profile-info-item:last-child {
+        border-bottom: none;
+      }
+      .profile-info-item i {
+        font-size: 22px;
+        color: #6366f1;
+        width: 28px;
+        text-align: center;
+        flex-shrink: 0;
+      }
+      .profile-info-item .info-content {
+        flex: 1;
+      }
+      .profile-info-item .info-label {
+        font-size: 11px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        color: var(--text-secondary, #6b7280);
+        margin-bottom: 2px;
+        display: block;
+      }
+      .profile-info-item .info-value {
+        font-size: 15px;
+        color: var(--text-primary, #1a1a2e);
+        font-weight: 500;
+      }
+      .profile-info-item a {
+        color: #6366f1;
+        text-decoration: none;
+        font-weight: 500;
+      }
+      .profile-info-item a:hover {
+        text-decoration: underline;
+      }
+      .social-links {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        margin-top: 8px;
+      }
+      .social-link {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        color: #fff;
+        text-decoration: none;
+        transition: transform 0.2s, box-shadow 0.2s;
+      }
+      .social-link:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      }
+      .social-link.instagram { background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+      .social-link.linkedin { background: #0077b5; }
+      .social-link.whatsapp { background: #25d366; }
+    </style>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="logo-area">
+        <div class="logo-icon"><i class="ph ph-camera"></i></div>
+        <div class="logo-text"><h1>Galeri 1 Siswa</h1><p>sekolah &bull; pribadi</p></div>
+      </div>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="nav-item"><i class="ph ph-squares-four"></i> Galeri</a>
+        <a href="tentang.html" class="nav-item"><i class="ph ph-info"></i> Tentang</a>
+        <a href="kontak.html" class="nav-item active"><i class="ph ph-user-circle"></i> Profil</a>
+      </nav>
+      <div class="header-actions">
+        <a href="upload.html" class="action-pill active" style="text-decoration: none; background-color: var(--accent-blue); color: var(--text-primary); border-color: var(--accent-blue);">
+          <i class="ph ph-upload-simple"></i> Upload Karya
+        </a>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="view-section active">
+        <section class="hero">
+          <h2 class="hero-title"></h2>
+          <p class="hero-desc"></p>
+        </section>
+
+        <section class="profile-section">
+          <div class="profile-card">
+            <div class="profile-avatar">R</div>
+            <h2 class="profile-name">Razan Fakhira Kurniawan</h2>
+            <p class="profile-role">SIJA &bull; SMKN 1 CIMAHI</p>
+
+            <div class="profile-info">
+              <div class="profile-info-item">
+                <i class="ph ph-envelope-simple"></i>
+                <div class="info-content">
+                  <span class="info-label">Email</span>
+                  <a href="mailto:razankurniawan211@gmail.com" class="info-value">razankurniawan211@gmail.com</a>
+                </div>
+              </div>
+              <div class="profile-info-item">
+                <i class="ph ph-instagram-logo"></i>
+                <div class="info-content">
+                  <span class="info-label">Instagram</span>
+                  <a href="https://instagram.com/razanf.k" target="_blank" class="info-value">@razanf.k</a>
+                </div>
+              </div>
+              <div class="profile-info-item">
+                <i class="ph ph-linkedin-logo"></i>
+                <div class="info-content">
+                  <span class="info-label">LinkedIn</span>
+                  <a href="https://www.linkedin.com/in/razan-fakhira-kurniawan-b05274376/" target="_blank" class="info-value">Razan Fakhira Kurniawan</a>
+                </div>
+              </div>
+              <div class="profile-info-item">
+                <i class="ph ph-whatsapp-logo"></i>
+                <div class="info-content">
+                  <span class="info-label">WhatsApp</span>
+                  <a href="https://wa.me/6281223241937" target="_blank" class="info-value">0812 2324 1937</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="https://instagram.com/razanf.k" target="_blank" class="social-link instagram" title="Instagram">
+                <i class="ph ph-instagram-logo"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/razan-fakhira-kurniawan-b05274376/" target="_blank" class="social-link linkedin" title="LinkedIn">
+                <i class="ph ph-linkedin-logo"></i>
+              </a>
+              <a href="https://wa.me/6281223241937" target="_blank" class="social-link whatsapp" title="WhatsApp">
+                <i class="ph ph-whatsapp-logo"></i>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer style="text-align: center; padding: 40px; color: var(--text-secondary); font-size: 14px; border-top: 1px solid var(--border-color); margin-top: 40px;">
+      <p>&copy; 2026 Galeri 1 Siswa. <a href="admin.html" style="color: inherit; text-decoration: underline">Admin Area</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

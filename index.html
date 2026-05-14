@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri 1 Siswa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo-area">
+      <div class="logo-icon"><i class="ph ph-camera"></i></div>
+      <div class="logo-text"><h1>Galeri 1 Siswa</h1><p>sekolah &bull; pribadi</p></div>
+    </div>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="nav-item active"><i class="ph ph-squares-four"></i> Galeri</a>
+      <a href="tentang.html" class="nav-item"><i class="ph ph-info"></i> Tentang</a>
+      <a href="kontak.html" class="nav-item"><i class="ph ph-envelope-simple"></i> Profil</a>
+    </nav>
+    <div class="header-actions">
+      <button id="themeToggle" class="action-pill" style="margin-right: 12px; background: transparent; cursor: none; width: 40px; justify-content: center; padding: 0;">
+        <i class="ph ph-moon" id="themeIcon" style="color: var(--text-primary); font-size: 18px;"></i>
+      </button>
+      <a href="upload.html" class="action-pill active" style="text-decoration: none; background-color: var(--accent-blue); color: var(--text-primary); border-color: var(--accent-blue);">
+        <i class="ph ph-upload-simple"></i> Upload Karya
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="gallery-view" class="view-section active">
+      <section class="hero-full-bleed" id="heroSection" style="background-image: url('uploads/razan.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <div class="hero-badge animate-in fade-up delay-1">SIJA · SMKN 1 CMI · 2025</div>
+          <h2 class="hero-title animate-in fade-up delay-2"><em>Galeri</em><br>Siswa</h2>
+          <p class="hero-desc animate-in fade-up delay-3">Kumpulan karya dari siswa/siswi SIJA dalam produk yang mereka buat.</p>
+          <div class="hero-actions animate-in fade-up delay-4">
+            <a href="#galleryGrid" class="hero-btn-pill">LIHAT KARYA →</a>
+            <div class="hero-stats">
+              <div class="stat-item"><strong id="statPhotos">0</strong><span>Karya</span></div>
+              <div class="stat-divider"></div>
+              <div class="stat-item"><strong id="statStudents">0</strong><span>Siswa</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="filters-section">
+        <div class="filter-label"><i class="ph ph-tag"></i> Kategori</div>
+        <div class="filter-buttons" id="categoryFilters"></div>
+        <div class="filter-count">Menampilkan <strong id="photoCount">0</strong> foto</div>
+      </section>
+      <section class="gallery-grid" id="galleryGrid"></section>
+    </div>
+  </main>
+
+  <div class="lightbox" id="lightboxModal">
+    <div class="lightbox-overlay" id="lightboxOverlay"></div>
+    <div class="lightbox-content">
+      <button class="modal-close" id="modalCloseBtn"><i class="ph ph-x"></i></button>
+      <div class="lightbox-image-area">
+        <img src="" alt="Photo" id="lightboxImage" />
+        <button class="nav-btn prev-btn" id="prevPhotoBtn"><i class="ph ph-caret-left"></i></button>
+        <button class="nav-btn next-btn" id="nextPhotoBtn"><i class="ph ph-caret-right"></i></button>
+        <button class="image-close-btn" id="imageCloseBtn"><i class="ph ph-x"></i></button>
+      </div>
+      <div class="lightbox-sidebar">
+        <div class="sidebar-header">
+          <h2 class="sidebar-title" id="lightboxTitle">Judul Foto</h2>
+          <p class="sidebar-subtitle" id="lightboxSubtitle">Kategori</p>
+          <p class="sidebar-student" id="lightboxStudent"><i class="ph ph-user"></i> Nama Siswa • Kelas / Tahun</p>
+        </div>
+        <div class="info-card">
+          <div class="info-label">INFORMASI</div>
+          <p class="info-text" id="lightboxDesc">Deskripsi lengkap dari foto.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer style="text-align: center; padding: 40px; color: var(--text-secondary); font-size: 14px; border-top: 1px solid var(--border-color);">
+    <p>&copy; 2025 Galeri 1 Siswa. <a href="admin.html" style="color: inherit; text-decoration: underline;">Admin Area</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

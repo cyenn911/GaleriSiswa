@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Upload Karya - Galer1Siswa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+   <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo-area"><div class="logo-icon"><i class="ph ph-camera"></i></div><div class="logo-text"><h1>Galeri 1 Siswa</h1><p>sekolah &bull; pribadi</p></div></div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-item"><i class="ph ph-squares-four"></i> Galeri</a>
+        <a href="tentang.html" class="nav-item"><i class="ph ph-info"></i> Tentang</a>
+        <a href="kontak.html" class="nav-item"><i class="ph ph-envelope-simple"></i> Profil</a>
+      </nav>
+      <div class="header-actions"><a href="upload.html" class="action-pill active" style="text-decoration: none; background-color: var(--accent-blue); color: var(--text-primary); border-color: var(--accent-blue);"><i class="ph ph-upload-simple"></i> Upload Karya</a></div>
+    </header>
+
+    <main class="container">
+      <section class="hero" style="margin-bottom: 24px">
+        <h2 class="hero-title" style="font-size: 36px"></h2>
+        <p class="hero-desc"></p>
+      </section>
+
+      <div class="upload-card">
+        <form id="uploadForm" class="upload-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="title">Judul Karya *</label>
+              <input type="text" id="title" required placeholder="Contoh: Smart Home IoT System" />
+            </div>
+          </div>
+
+          <div class="form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px">
+            <div class="form-group">
+              <label for="studentName">Nama Siswa *</label>
+              <input type="text" id="studentName" required placeholder="Nama lengkap" />
+            </div>
+            <div class="form-group">
+              <label for="studentClass">Kelas/Tahun *</label>
+              <input type="text" id="studentClass" required placeholder="Contoh: XII SIJA 1 / 2025" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="category">Kategori *</label>
+              <select id="category" class="form-select" required>
+                <option value="">Pilih Kategori</option>
+                <option value="IOT">IOT</option>
+                <option value="GAME">GAME</option>
+                <option value="APLIKASI">APLIKASI</option>
+                <option value="WEBSITE">WEBSITE</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="description">Keterangan *</label>
+            <textarea id="description" rows="4" required placeholder="Ceritakan tentang karya ini..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label>Foto Karya *</label>
+            <div class="file-upload-area" id="dropArea">
+              <i class="ph ph-cloud-arrow-up" style="font-size: 48px; color: var(--text-secondary); margin-bottom: 12px;"></i>
+              <p style="font-weight: 500">Pilih file atau seret ke sini</p>
+              <p style="font-size: 13px; color: var(--text-secondary); margin-bottom: 16px;">JPG, PNG maks 5MB</p>
+              <button type="button" class="btn-outline" onclick="document.getElementById('imageUpload').click()">Browse Files</button>
+              <input type="file" id="imageUpload" accept="image/jpeg, image/png" style="display: none" required />
+              <div id="imagePreview" style="display: none; margin-top: 16px">
+                <img src="" alt="Preview" style="max-width: 100%; max-height: 200px; border-radius: 8px" />
+                <button type="button" id="removeImageBtn" class="btn-text" style="color: #ef4444; margin-top: 8px">Hapus Foto</button>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="submit-btn" id="submitUploadBtn">Kirim ke Admin</button>
+        </form>
+      </div>
+    </main>
+
+    <footer style="text-align: center; padding: 40px; color: var(--text-secondary); font-size: 14px; margin-top: 40px; border-top: 1px solid var(--border-color);">
+      <p>&copy; 2025 Galeri 1 Siswa. <a href="admin.html" style="color: inherit; text-decoration: underline">Admin Area</a></p>
+    </footer>
+    <script src="upload.js"></script>
+  </body>
+</html>
